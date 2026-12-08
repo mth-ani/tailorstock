@@ -29,10 +29,10 @@ export default function Topbar({ title, onMenuClick, searchValue, onSearchChange
           <span className="notification-dot" />
         </button>
         <div className="topbar-profile" aria-label="Current user">
-          <div className="profile-avatar">AY</div>
+          <div className="profile-avatar">SA</div>
           <div className="profile-copy">
-            <strong>Amina Yusuf</strong>
-            <span>Manager</span>
+            <strong>System Administrator</strong>
+            <span>Administrator</span>
           </div>
         </div>
       </div>

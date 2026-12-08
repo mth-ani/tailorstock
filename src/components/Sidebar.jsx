@@ -44,10 +44,9 @@ export default function Sidebar({ activePage, onNavigate, isOpen, onClose }) {
         <div className="sidebar-footer">
           <div className="workspace-avatar">TS</div>
           <div className="workspace-copy">
-            <strong>Tailoring Studio</strong>
-            <span>Administrator</span>
+            <strong>TailorStock</strong>
+            <span>System Administrator</span>
           </div>
-          <button className="icon-button" aria-label="Open account menu"><Icon name="chevron" size={17} /></button>
         </div>
       </aside>
     </>
